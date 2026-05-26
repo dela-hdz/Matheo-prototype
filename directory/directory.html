@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Directorio</title>
+
+    <!-- Local CSS -->
+    <link rel="stylesheet" href="./matheoDirectory.css">
+
+    <!-- Theme preload -->
+    <script>
+        (function () {
+            const saved = localStorage.getItem("theme");
+
+            if (saved === "dark") {
+                document.documentElement.classList.add("darkmode");
+            } else if (saved === "light") {
+                document.documentElement.classList.remove("darkmode");
+            } else {
+                const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+
+                if (prefersDark) {
+                    document.documentElement.classList.add("darkmode");
+                }
+            }
+        })();
+    </script>
+
+    <!-- Shared JS -->
+    <script
+        type="text/javascript"
+        src="../sharedResources/theme/theme.js"
+        defer>
+    </script>
+</head>
+
+<body>
+
+    <!-- TOP BANNER -->
+    <div class="banner">
+        <div>
+            <button class="banner-btn" onclick="history.back()">
+
+                <img
+                    src="../sharedResources/resources/BUTTON-GOBACK.svg"
+                    alt="go back"
+                    width="40"
+                    height="40">
+
+                <span class="banner-text">Directorio</span>
+            </button>
+        </div>
+    </div>
+
+    <div class="banner-box"></div>
+
+
+    <!-- INTRO TEXT -->
+    <div class="info-textbox">
+        <span>
+            Bienvenido al directorio, aquí encontrarás las entradas de Matheo que se han creado hasta la fecha.
+            Siéntete libre de explorar lo que <strong>Matheo Git Prototype</strong> tiene para ofrecerte.
+        </span>
+    </div>
+
+
+    <!-- ================================================= -->
+    <!-- SUM NUMBER WITH FRACTION -->
+    <!-- ================================================= -->
+
+    <div class="directory-box">
+        <div class="directory-items">
+
+            <!-- TYPE ICON -->
+            <div class="directory-items-type">
+                <img
+                    src="../sharedResources/resources/ICON-TYPE-OFFICIAL.svg"
+                    alt="official entry">
+            </div>
+
+            <!-- CONTENT -->
+            <div class="directory-items-text">
+
+                <!-- TITLE -->
+                <p>
+                    <a
+                        href="../calculators/sumNumWithFract/matheoTemplate.html"
+                        id="problem-name">
+
+                        Sumar Entero con Fracción
+                    </a>
+
+                    <span class="dev-name">By</span>
+
+                    <a href="#" id="dev-name">
+                        Matheo Team
+                    </a>
+                </p>
+
+                <!-- DESCRIPTION -->
+                <p>
+                    <span id="problem-info">
+                        Sumar un número entero con una fracción y mostrar
+                        el procedimiento paso a paso.
+                    </span>
+                </p>
+
+                <!-- DATES -->
+                <p class="dates-info">
+                    Created in
+                    <span id="created-date">25/05/2026</span>,
+
+                    Updated in
+                    <span id="updated-date">25/05/2026</span>
+                </p>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ================================================= -->
+    <!-- SUB NUMBER WITH FRACTION -->
+    <!-- ================================================= -->
+
+    <div class="directory-box">
+        <div class="directory-items">
+
+            <!-- TYPE ICON -->
+            <div class="directory-items-type">
+                <img
+                    src="../sharedResources/resources/ICON-TYPE-OFFICIAL.svg"
+                    alt="official entry">
+            </div>
+
+            <!-- CONTENT -->
+            <div class="directory-items-text">
+
+                <!-- TITLE -->
+                <p>
+                    <a
+                        href="../calculators/subNumWithFract/matheoTemplate.html"
+                        id="problem-name">
+
+                        Restar Entero con Fracción
+                    </a>
+
+                    <span class="dev-name">By</span>
+
+                    <a href="#" id="dev-name">
+                        Matheo Team
+                    </a>
+                </p>
+
+                <!-- DESCRIPTION -->
+                <p>
+                    <span id="problem-info">
+                        Restar un número entero con una fracción y mostrar
+                        el procedimiento paso a paso.
+                    </span>
+                </p>
+
+                <!-- DATES -->
+                <p class="dates-info">
+                    Created in
+                    <span id="created-date">25/05/2026</span>,
+
+                    Updated in
+                    <span id="updated-date">25/05/2026</span>
+                </p>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
